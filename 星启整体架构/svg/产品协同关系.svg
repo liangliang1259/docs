@@ -1,0 +1,94 @@
+<svg viewBox="0 0 900 540" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;font-family:'PingFang SC','Helvetica Neue',Arial,sans-serif;">
+  <defs>
+    <linearGradient id="grad-client" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#bfdbfe;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="grad-platform" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ccfbf1;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#99f6e4;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="grad-maas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ede9fe;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#ddd6fe;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="grad-infra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#fde68a;stop-opacity:1"/>
+    </linearGradient><linearGradient id="grad-shared" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:1"/>
+    <stop offset="100%" style="stop-color:#bae6fd;stop-opacity:1"/>
+  </linearGradient>
+    <linearGradient id="grad-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f9ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1"/>
+    </linearGradient><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+    <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/>
+  </marker>
+    <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3b82f6"/>
+    </marker><filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#94a3b8" flood-opacity="0.3"/>
+  </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="540" fill="url(#grad-bg)" rx="16" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" fill="#1e293b" font-size="17" font-weight="700" letter-spacing="2">产品协同架构图</text>
+  <line x1="200" y1="48" x2="700" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Layer 1: 企业客户端 -->
+  <rect x="80" y="64" width="740" height="80" rx="10" fill="url(#grad-client)" stroke="#93c5fd" stroke-width="1" filter="url(#shadow)"/>
+  <text x="450" y="94" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700" letter-spacing="1">企业客户端</text>
+  <text x="450" y="116" text-anchor="middle" fill="#1e40af" font-size="12">业务人员 ／ IT管理员 ／ 开发者 ／ 数据科学家 ／ ISV合作伙伴</text>
+
+  <!-- Arrows down from client -->
+  <line x1="270" y1="144" x2="270" y2="172" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+  <line x1="630" y1="144" x2="630" y2="172" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 2: Two platforms side by side -->
+  <rect x="80" y="172" width="340" height="90" rx="10" fill="url(#grad-platform)" stroke="#5eead4" stroke-width="1" filter="url(#shadow)"/>
+  <text x="250" y="200" text-anchor="middle" fill="#134e4a" font-size="12" font-weight="700">企业管控 + Agent 开发平台</text>
+  <text x="250" y="220" text-anchor="middle" fill="#0f766e" font-size="11">面向企业内部使用</text>
+  <text x="250" y="238" text-anchor="middle" fill="#134e4a" font-size="10">Agent生命周期管理 · RBAC · 监控告警</text>
+
+  <rect x="480" y="172" width="340" height="90" rx="10" fill="url(#grad-platform)" stroke="#5eead4" stroke-width="1" filter="url(#shadow)"/>
+  <text x="650" y="200" text-anchor="middle" fill="#134e4a" font-size="12" font-weight="700">星启智能（Agent 能力平台）</text>
+  <text x="650" y="220" text-anchor="middle" fill="#0f766e" font-size="11">面向外部商业化</text>
+  <text x="650" y="238" text-anchor="middle" fill="#134e4a" font-size="10">API托管 · SDK生成 · 开发者生态</text>
+
+  <!-- Shared engine label between the two boxes -->
+  <rect x="310" y="195" width="160" height="46" rx="8" fill="url(#grad-shared)" stroke="#0ea5e9" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="390" y="214" text-anchor="middle" fill="#0c4a6e" font-size="10" font-weight="600">共享核心引擎</text>
+  <text x="390" y="229" text-anchor="middle" fill="#075985" font-size="9">Agent编排 · 工具链 · 记忆</text>
+
+  <!-- Arrows down from two platforms to maas -->
+  <line x1="270" y1="262" x2="270" y2="310" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+  <line x1="630" y1="262" x2="630" y2="310" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+  <!-- converge lines to center -->
+  <line x1="270" y1="310" x2="450" y2="310" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="630" y1="310" x2="450" y2="310" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="450" y1="310" x2="450" y2="330" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 3: MaaS -->
+  <rect x="160" y="330" width="580" height="80" rx="10" fill="url(#grad-maas)" stroke="#c4b5fd" stroke-width="1" filter="url(#shadow)"/>
+  <text x="450" y="358" text-anchor="middle" fill="#4c1d95" font-size="12" font-weight="700">星启智擎 — MaaS 统一治理平台</text>
+  <text x="450" y="378" text-anchor="middle" fill="#5b21b6" font-size="11">统一模型接入层 · 计费计量 · 合规审计 · 权限管控 · 多租户隔离</text>
+  <text x="450" y="396" text-anchor="middle" fill="#6d28d9" font-size="10">金融级合规 · 数据不出域 · 等保三级</text>
+
+  <!-- Arrow down to infra -->
+  <line x1="450" y1="410" x2="450" y2="438" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 4: Infrastructure -->
+  <rect x="80" y="438" width="740" height="66" rx="10" fill="url(#grad-infra)" stroke="#fcd34d" stroke-width="1" filter="url(#shadow)"/>
+  <text x="450" y="463" text-anchor="middle" fill="#78350f" font-size="12" font-weight="700">异构芯片微调 + MaaS 底座平台</text>
+  <text x="450" y="484" text-anchor="middle" fill="#92400e" font-size="11">华为昇腾 910B ／ 寒武纪 MLU370 ／ 海光 DCU ／ NVIDIA GPU 统一调度</text>
+
+  <!-- Layer labels on left -->
+  <text x="30" y="104" text-anchor="middle" fill="#475569" font-size="10" transform="rotate(-90,30,104)">接入层</text>
+  <text x="30" y="217" text-anchor="middle" fill="#475569" font-size="10" transform="rotate(-90,30,217)">应用层</text>
+  <text x="30" y="370" text-anchor="middle" fill="#475569" font-size="10" transform="rotate(-90,30,370)">治理层</text>
+  <text x="30" y="471" text-anchor="middle" fill="#475569" font-size="10" transform="rotate(-90,30,471)">底座层</text>
+</svg>
